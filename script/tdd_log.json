@@ -98,9 +98,47 @@
     "testId": 3
   },
   {
-    "commitId": "HEAD",
+    "commitId": "64a7c10155d84876de6353c87a70e06144dc5b3b",
     "commitName": "refactor: creación de clase EmployeesRepository",
     "commitTimestamp": 1763038919055,
     "testId": 3
+  },
+  {
+    "numPassedTests": 7,
+    "failedTests": 2,
+    "numTotalTests": 9,
+    "timestamp": 1763039134432,
+    "success": false,
+    "testId": 4
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1763039195927,
+    "success": false,
+    "testId": 4
+  },
+  {
+    "numPassedTests": 8,
+    "failedTests": 1,
+    "numTotalTests": 9,
+    "timestamp": 1763039361592,
+    "success": false,
+    "testId": 4
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1763039471764,
+    "success": true,
+    "testId": 4
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "refactor: extracción del método sendGreetingToEmployee()",
+    "commitTimestamp": 1763039505477,
+    "testId": 4
   }
 ]
