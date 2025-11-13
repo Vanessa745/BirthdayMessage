@@ -8,9 +8,15 @@
     "testId": 0
   },
   {
-    "commitId": "HEAD",
+    "commitId": "c0278edc3373e4fddda180db01848299cd77639f",
     "commitName": "feat: birthday service",
     "commitTimestamp": 1762575411893,
     "testId": 0
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "chore: instalación de dependencias",
+    "commitTimestamp": 1763036750005,
+    "testId": 1
   }
 ]
