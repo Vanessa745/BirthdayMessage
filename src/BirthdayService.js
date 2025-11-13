@@ -1,15 +1,15 @@
 import { GreetingDelivery } from "./GreetingDelivery";
 
 export class BirthdayService {
-  constructor(employeesRepository) {
+  constructor(employeesRepository, greetingsDelivery) {
     this.employeesRepository = employeesRepository;
+    this.greetingsDelivery = greetingsDelivery;
   }
 
-  sendGreetings(ourDate, smtpUrl, smtpPort, transport) {
-    let greetingDelivery = new GreetingDelivery();
+  sendGreetings(ourDate) {
     const employees = this.employeesRepository.getEmployeesByBirthday(ourDate);
     employees.forEach((employee) => {
-      greetingDelivery.sendGreetingToEmployee(employee, smtpUrl, smtpPort, transport);
+      this.greetingsDelivery.sendGreetingToEmployee(employee);
     });
   }
 }

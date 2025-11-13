@@ -95,12 +95,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "c6d131049b35bd64910867e90f560ab712744078",
     "author": "Vanessa745",
     "commit": {
       "date": "2025-11-13T13:14:38.000Z",
       "message": "refactor: creación de la clase GreetingDelivery",
-      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/HEAD"
+      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/c6d131049b35bd64910867e90f560ab712744078"
     },
     "stats": {
       "total": 32,
@@ -109,6 +109,25 @@
       "date": "2025-11-13"
     },
     "coverage": 93.18,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Vanessa745",
+    "commit": {
+      "date": "2025-11-13T13:27:00.000Z",
+      "message": "refactor: implementación de la clase GreetingDelivery",
+      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/HEAD"
+    },
+    "stats": {
+      "total": 27,
+      "additions": 17,
+      "deletions": 10,
+      "date": "2025-11-13"
+    },
+    "coverage": 93.62,
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"

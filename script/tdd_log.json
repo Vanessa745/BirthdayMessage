@@ -158,9 +158,47 @@
     "testId": 5
   },
   {
-    "commitId": "HEAD",
+    "commitId": "c6d131049b35bd64910867e90f560ab712744078",
     "commitName": "refactor: creación de la clase GreetingDelivery",
     "commitTimestamp": 1763039679457,
     "testId": 5
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1763039736720,
+    "success": true,
+    "testId": 6
+  },
+  {
+    "numPassedTests": 7,
+    "failedTests": 2,
+    "numTotalTests": 9,
+    "timestamp": 1763039808493,
+    "success": false,
+    "testId": 6
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1763040129694,
+    "success": true,
+    "testId": 6
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1763040381742,
+    "success": true,
+    "testId": 6
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "refactor: implementación de la clase GreetingDelivery",
+    "commitTimestamp": 1763040421867,
+    "testId": 6
   }
 ]
