@@ -38,12 +38,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "17d31b9ebae3f438fe792cc4107a8070e47733d8",
     "author": "Vanessa745",
     "commit": {
       "date": "2025-11-13T12:33:34.000Z",
       "message": "refactor: extracción del método getEmployeesByBirthday()",
-      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/HEAD"
+      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/17d31b9ebae3f438fe792cc4107a8070e47733d8"
     },
     "stats": {
       "total": 7,
@@ -52,6 +52,25 @@
       "date": "2025-11-13"
     },
     "coverage": 92.31,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Vanessa745",
+    "commit": {
+      "date": "2025-11-13T13:01:57.000Z",
+      "message": "refactor: creación de clase EmployeesRepository",
+      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/HEAD"
+    },
+    "stats": {
+      "total": 85,
+      "additions": 48,
+      "deletions": 37,
+      "date": "2025-11-13"
+    },
+    "coverage": 92.86,
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"
