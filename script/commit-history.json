@@ -19,12 +19,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "ca3ef6aaedfcb221a92c24219405f6d1d3e36330",
     "author": "Vanessa745",
     "commit": {
       "date": "2025-11-13T12:25:48.000Z",
       "message": "chore: instalación de dependencias",
-      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/HEAD"
+      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/ca3ef6aaedfcb221a92c24219405f6d1d3e36330"
     },
     "stats": {
       "total": 27514,
@@ -33,6 +33,25 @@
       "date": "2025-11-13"
     },
     "coverage": 91.89,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Vanessa745",
+    "commit": {
+      "date": "2025-11-13T12:33:34.000Z",
+      "message": "refactor: extracción del método getEmployeesByBirthday()",
+      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/HEAD"
+    },
+    "stats": {
+      "total": 7,
+      "additions": 6,
+      "deletions": 1,
+      "date": "2025-11-13"
+    },
+    "coverage": 92.31,
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"

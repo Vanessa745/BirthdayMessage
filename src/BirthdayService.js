@@ -5,7 +5,7 @@ import { Employee } from "./Employee";
 export class BirthdayService {
   constructor() {}
 
-  sendGreetings(ourDate, fileName, smtpUrl, smtpPort, transport) {
+  getEmployeesByBirthday(ourDate, fileName) {
     const data = fs.readFileSync(
       path.resolve(__dirname, `${fileName}`), //`../${fileName}`),
       "UTF-8"
@@ -18,6 +18,11 @@ export class BirthdayService {
       .map((line) => this.createEmployeeFromLine(line))
       .filter((employee) => employee.isBirthday(ourDate));
 
+    return employees;
+  }
+
+  sendGreetings(ourDate, fileName, smtpUrl, smtpPort, transport) {
+    const employees = this.getEmployeesByBirthday(ourDate, fileName);
     employees.forEach((employee) => {
       const message = {
         host: smtpUrl,

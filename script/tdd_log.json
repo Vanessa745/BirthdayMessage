@@ -14,9 +14,31 @@
     "testId": 0
   },
   {
-    "commitId": "HEAD",
+    "commitId": "ca3ef6aaedfcb221a92c24219405f6d1d3e36330",
     "commitName": "chore: instalación de dependencias",
     "commitTimestamp": 1763036750005,
     "testId": 1
+  },
+  {
+    "numPassedTests": 6,
+    "failedTests": 3,
+    "numTotalTests": 9,
+    "timestamp": 1763037077433,
+    "success": false,
+    "testId": 2
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1763037159944,
+    "success": true,
+    "testId": 2
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "refactor: extracción del método getEmployeesByBirthday()",
+    "commitTimestamp": 1763037215576,
+    "testId": 2
   }
 ]
