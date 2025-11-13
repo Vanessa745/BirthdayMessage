@@ -76,12 +76,12 @@
     "conclusion": "success"
   },
   {
-    "sha": "HEAD",
+    "sha": "929e6211242c1c94ca1f82c86874dfd419bc009f",
     "author": "Vanessa745",
     "commit": {
       "date": "2025-11-13T13:11:43.000Z",
       "message": "refactor: extracción del método sendGreetingToEmployee()",
-      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/HEAD"
+      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/929e6211242c1c94ca1f82c86874dfd419bc009f"
     },
     "stats": {
       "total": 22,
@@ -90,6 +90,25 @@
       "date": "2025-11-13"
     },
     "coverage": 93.02,
+    "test_count": 9,
+    "failed_tests": 0,
+    "conclusion": "success"
+  },
+  {
+    "sha": "HEAD",
+    "author": "Vanessa745",
+    "commit": {
+      "date": "2025-11-13T13:14:38.000Z",
+      "message": "refactor: creación de la clase GreetingDelivery",
+      "url": "https://github.com/Vanessa745/BirthdayMessage/commit/HEAD"
+    },
+    "stats": {
+      "total": 32,
+      "additions": 19,
+      "deletions": 13,
+      "date": "2025-11-13"
+    },
+    "coverage": 93.18,
     "test_count": 9,
     "failed_tests": 0,
     "conclusion": "success"

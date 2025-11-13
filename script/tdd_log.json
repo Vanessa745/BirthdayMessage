@@ -136,9 +136,31 @@
     "testId": 4
   },
   {
-    "commitId": "HEAD",
+    "commitId": "929e6211242c1c94ca1f82c86874dfd419bc009f",
     "commitName": "refactor: extracción del método sendGreetingToEmployee()",
     "commitTimestamp": 1763039505477,
     "testId": 4
+  },
+  {
+    "numPassedTests": 7,
+    "failedTests": 2,
+    "numTotalTests": 9,
+    "timestamp": 1763039634951,
+    "success": false,
+    "testId": 5
+  },
+  {
+    "numPassedTests": 9,
+    "failedTests": 0,
+    "numTotalTests": 9,
+    "timestamp": 1763039655110,
+    "success": true,
+    "testId": 5
+  },
+  {
+    "commitId": "HEAD",
+    "commitName": "refactor: creación de la clase GreetingDelivery",
+    "commitTimestamp": 1763039679457,
+    "testId": 5
   }
 ]
